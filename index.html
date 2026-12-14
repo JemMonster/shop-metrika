@@ -6,9 +6,19 @@
     <title>TechShop — Демонстрация Яндекс Метрики</title>
     <link rel="stylesheet" href="css/style.css">
     
-    <!-- YANDEX METRIKA COUNTER -->
-    <!-- ВСТАВЬТЕ СЮДА КОД СЧЁТЧИКА ЯНДЕКС МЕТРИКИ -->
-    <!-- Пример: <script type="text/javascript" > ... </script><noscript>...</noscript> -->
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){
+            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115087145', 'ym');
+
+        ym(115087145, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/115087145" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
 </head>
 <body>
     <header class="header">
@@ -26,7 +36,7 @@
     <main class="container">
         <h1 class="page-title">Популярные товары</h1>
         <div class="products-grid" id="products-container">
-            <!-- Товары будут сгенерированы через JS для чистоты кода, но можно и статически -->
+            <!-- Товары будут сгенерированы через JS -->
         </div>
 
         <section class="subscribe-section">

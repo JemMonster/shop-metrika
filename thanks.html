@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спасибо за заказ! — TechShop</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- YANDEX METRIKA COUNTER -->
+    <!-- ВСТАВЬТЕ СЮДА КОД СЧЁТЧИКА ЯНДЕКС МЕТРИКИ (тот же, что и в index.html) -->
+</head>
+<body>
+    <main class="container thanks-container">
+        <div class="thanks-card">
+            <h1 class="thanks-title">✅ Спасибо за заказ!</h1>
+            <p class="thanks-text">Ваш заказ успешно принят. Менеджер свяжется с вами в ближайшее время.</p>
+            <a href="index.html" class="btn btn--primary">Вернуться в магазин</a>
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Автоматическая отправка цели при загрузке страницы благодарности
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof ym === 'function') {
+                ym(YM_ID, 'reachGoal', 'ORDER');
+                console.log('Метрика: цель ORDER отправлена со страницы thanks.html');
+            }
+        });
+    </script>
+</body>
+</html>

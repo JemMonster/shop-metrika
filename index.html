@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechShop — Демонстрация Яндекс Метрики</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- YANDEX METRIKA COUNTER -->
+    <!-- ВСТАВЬТЕ СЮДА КОД СЧЁТЧИКА ЯНДЕКС МЕТРИКИ -->
+    <!-- Пример: <script type="text/javascript" > ... </script><noscript>...</noscript> -->
+</head>
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <div class="logo">🛒 TechShop</div>
+            <div class="header__actions">
+                <div class="cart-info">
+                    Корзина: <span id="cart-count" class="cart-count">0</span> шт.
+                </div>
+                <button id="checkout-btn" class="btn btn--primary">Оформить заказ</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">Популярные товары</h1>
+        <div class="products-grid" id="products-container">
+            <!-- Товары будут сгенерированы через JS для чистоты кода, но можно и статически -->
+        </div>
+
+        <section class="subscribe-section">
+            <h2>Подпишитесь на новости</h2>
+            <p>Получайте скидки и обновления первыми.</p>
+            <form id="subscribe-form" class="subscribe-form">
+                <input type="email" name="email" placeholder="Ваш email" required class="input-field">
+                <button type="submit" class="btn btn--accent">Подписаться</button>
+            </form>
+            <p id="subscribe-message" class="subscribe-message"></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 TechShop. Учебный проект для демонстрации аналитики.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
